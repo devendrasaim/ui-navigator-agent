@@ -1,0 +1,4 @@
+google-generativeai
+playwright
+python-dotenv
+Pillow
